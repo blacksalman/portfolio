@@ -713,7 +713,7 @@ function drawParticles() {
 drawParticles();
 
 // ── MARQUEE ──
-const marqueeItems = ['Sarvahitha Ayurvedalaya', 'Renovus Technologies', 'React.js', 'Node.js', 'n8n Automation', 'LLM Integration', 'WooCommerce', 'MongoDB', 'Playwright', 'Agentic AI', 'Next.js', 'PHP'];
+const marqueeItems = ['CXO Enterprise', 'Sarvahitha Ayurvedalaya', 'Renovus Technologies', 'React.js', 'Node.js', 'n8n Automation', 'LLM Integration', 'WooCommerce', 'MongoDB', 'Playwright', 'Agentic AI', 'Next.js', 'PHP'];
 const track = document.getElementById('marquee');
 const full = [...marqueeItems, ...marqueeItems];
 track.innerHTML = full.map(t => `<span class="marquee-item"><span class="marquee-dot"></span>${t}</span>`).join('');
@@ -744,17 +744,29 @@ skillsData.forEach((g, gi) => {
 // ── EXPERIENCE DATA ──
 const expData = [
   {
-    company: 'Sarvahitha Ayurvedalaya Pvt Ltd',
-    role: 'Senior Full Stack Developer',
-    loc: 'Bangalore',
-    date: 'Jan 2024 – Present',
+    company: 'CXO Enterprise',
+    role: 'Senior Full Stack Engineer',
+    loc: 'Remote',
+    date: 'Apr 2025 – Present',
     bullets: [
       'Spearheaded end-to-end development of a scalable eCommerce platform, improving page load speed by 35%',
       'Engineered 35+ custom WordPress/WooCommerce plugins, reducing manual intervention by 40%',
       'Designed and maintained RESTful APIs using Node.js, Express, and PHP for 5+ third-party integrations',
       'Architected an agentic AI chatbot with LLM tool-based reasoning, resolving 60% of customer queries autonomously',
+    ]
+  },
+  {
+    company: 'Sarvahitha Ayurvedalaya Pvt Ltd',
+    role: 'Full Stack Developer',
+    loc: 'Bangalore',
+    date: 'Jan 2024 – Mar 2025',
+    bullets: [
+      'Developed and deployed 35+ custom WordPress/WooCommerce plugins and themes, extending platform functionality and cutting manual workflows by 40%',
+      'Customized WooCommerce checkout flows, product pages, and cart logic to improve conversion rates and user experience',
+      'Integrated WooCommerce with payment gateways, shipping providers, and ERP systems via RESTful APIs',
+      'Optimized WooCommerce store performance through advanced caching strategies and database query tuning, reducing load time by 30%',
       'Built n8n automation pipelines eliminating 15+ hours of weekly manual work',
-      'Implemented Playwright-based automation, reducing QA cycles by 25%',
+      'Implemented Playwright-based test automation, reducing QA cycles by 25%',
       'Mentored 3 junior developers, improving team delivery speed by 20%',
     ]
   },
